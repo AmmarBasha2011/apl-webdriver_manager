@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة webdriver_manager للغة APL
 
 مكتبة webdriver_manager للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `webdriver_manager`.
